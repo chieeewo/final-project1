@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- this comment brought to you by a lukewarm cup of tea -->
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contact | Three Moons - Joshua Lumanog, Graphic Designer</title>
+	<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- if you read this you owe me a churro -->
+<body>
+	<!-- MAIN CONTAINER -->
+	<div class="main">
+
+		<!-- HEADER -->
+		<div class="header">
+			<h1>Three Moons</h1>
+			<p>Joshua Lumanog, Graphic Designer</p>
+		</div>
+
+		<!-- NAVIGATION -->
+		<div class="navigation">
+			<ul>
+				<li><a href="index.html" title="Go to the Three Moons home page">Home</a></li>
+				<li><a href="samples.html" title="See Three Moons work samples">Samples</a></li>
+				<li><a href="contact.html" title="Get in touch with Three Moons" class="current">Contact</a></li>
+			</ul>
+		</div>
+
+		<!-- CONTENT -->
+		<div class="content">
+			<h2>Contact</h2>
+			<p>Got a project in mind? Tell me about it and I'll get back to you soon.</p>
+			<!-- CONTACT FORM -->
+			<form action="contact_action.php" method="post">
+				<!-- FIRST NAME -->
+				<label for="firstname">First Name</label>
+				<input type="text" id="firstname" name="firstname" placeholder="Your first name" required>
+
+				<!-- LAST NAME -->
+				<label for="lastname">Last Name</label>
+				<input type="text" id="lastname" name="lastname" placeholder="Your last name" required>
+
+				<!-- EMAIL -->
+				<label for="email">Email</label>
+				<input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+				<!-- INTERESTED IN (DROPDOWN) -->
+				<label for="interest">Interested in</label>
+				<select id="interest" name="interest">
+					<option value="portraits">Portraits</option>
+					<option value="floral">Floral Concepts</option>
+					<option value="illustration">Illustration</option>
+					<option value="other">Something else</option>
+				</select>
+
+				<!-- TIMELINE (RADIO BUTTONS) -->
+				<fieldset>
+					<legend>Timeline</legend>
+					<label class="choice"><input type="radio" name="timeline" value="flexible" checked> Flexible</label>
+					<label class="choice"><input type="radio" name="timeline" value="month"> Within a month</label>
+					<label class="choice"><input type="radio" name="timeline" value="rush"> Rush job</label>
+				</fieldset>
+
+				<!-- STYLES (CHECKBOXES) -->
+				<fieldset>
+					<legend>Styles I like</legend>
+					<label class="choice"><input type="checkbox" name="style1" value="ink"> Bold ink</label>
+					<label class="choice"><input type="checkbox" name="style2" value="comic"> Comic book</label>
+					<label class="choice"><input type="checkbox" name="style3" value="fantasy"> Fantasy</label>
+				</fieldset>
+
+				<!-- MESSAGE -->
+				<label for="message">Message</label>
+				<textarea id="message" name="message" placeholder="Your message here"></textarea>
+
+				<!-- SUBMIT / RESET BUTTONS -->
+				<input type="submit" value="Submit">
+				<input type="reset" value="Reset">
+			</form>
+		</div>
+
+		<!-- FOOTER -->
+		<div class="footer">
+			<p>&copy; 2026 THREE MOONS. ALL RIGHTS RESERVED.</p>
+		</div>
+
+	</div>
+<!-- my sock has a hole in it and i am simply living with that -->
+</body>
+</html>
